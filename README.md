@@ -1,7 +1,5 @@
 # Hospitality-Sector-Management
 
-**Hospitality Sector Revenue Optimization** [View Deck](https://drive.google.com/file/d/17NpS4Py2a10JcKdYzH7zlPAXZA_5QCgw/view?usp=sharing)
-
 **Optimizing Revenue Leakage & Profitability in the Hospitality Sector**
 
 This project builds a data-driven framework to identify and resolve revenue leakage challenges in the hospitality sector. It analyzes weekday vs weekend occupancy, high cancellation patterns, and premium room unrealized revenue, providing actionable recommendations to maximize profitability.
@@ -108,12 +106,3 @@ _Revenue Realization:_
 
 **Dashboard & SQL** - Uploaded on github
 
-
-
-**Team**
-
-Yoshita Banerjee – B. Tech CL, IITG ’26
-
-Jayes Ranjan – B. Tech CE, IITG ’26
-
-Prakrati Sahu – B. Tech CL, IITG ’26
